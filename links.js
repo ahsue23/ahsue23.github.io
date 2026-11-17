@@ -23,11 +23,11 @@ window.AHSUE_LINKS = {
       description: "아슈부부가 시골집 구한 방법 (지역 선택 가능)",
       url: "https://www.greendaero.go.kr/svc/rfph/edc/house/front/apply.do",
     },
-    {
-      title: "🍂(광고) 낙엽 청소에 사용한 송풍기",
-      description: "아슈부부가 사용해 본 나리온 42V 송풍기",
-      url: "https://brand.naver.com/naughtyon/products/11181651453",
-    },
+    //{
+    //  title: "🍂(광고) 낙엽 청소에 사용한 송풍기",
+    //  description: "아슈부부가 사용해 본 나리온 42V 송풍기",
+    //  url: "https://brand.naver.com/naughtyon/products/11181651453",
+    //},
   ],
   email: "ahsue23@gmail.com",
   // true로 바꾸면 웹 링크가 새 탭에서 열립니다.
