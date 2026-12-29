@@ -13,8 +13,22 @@
     <link rel="preload" href="./assets/fonts/uhbee-sehyun.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./assets/fonts/lee-seoyun.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="./styles.css">
-    <script src="./links.js" defer></script>
-    <script src="./app.js" defer></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // 접속할 때마다 최신 링크 목록 불러오기
+        const links = document.createElement("script");
+        links.src = "./links.js?v=" + Date.now();
+
+        // 링크 목록을 불러온 후 화면 구성
+        links.onload = () => {
+          const app = document.createElement("script");
+          app.src = "./app.js";
+          document.head.appendChild(app);
+        };
+
+        document.head.appendChild(links);
+      });
+    </script>
   </head>
   <body>
     <main class="page" aria-labelledby="page-title">
