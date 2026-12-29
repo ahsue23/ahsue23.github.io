@@ -19,6 +19,11 @@ window.AHSUE_LINKS = {
   // extra: []로 비우면 제목·설명·구분선을 포함한 섹션 전체가 사라집니다.
   extra: [
     {
+      title: "📦(광고) 이사 무료 견적 신청하기",
+      description: "파손 걱정 줄이고 추가금 0원 내는 이사",
+      url: "https://get.miso.kr/swuxhfp",
+    },
+    {
       title: "🌱그린대로 | 귀농인의 집 찾아보기",
       description: "아슈부부가 시골집 구한 방법 (지역 선택 가능)",
       url: "https://www.greendaero.go.kr/svc/rfph/edc/house/front/apply.do",
